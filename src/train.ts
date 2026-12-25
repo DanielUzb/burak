@@ -13,4 +13,4 @@ function getSquareNumbers(numbers: number[]) {
     return result;
 }
 
-console.log(getSquareNumbers([1, 2, 3]));
+console.log(getSquareNumbers([1, 2, 3])); 
