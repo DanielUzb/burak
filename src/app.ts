@@ -19,6 +19,11 @@ app.use(morgan(MORGAN_FORMAT));
 app.set("views", path.join(__dirname, "views"));
 app.set("view engine", "ejs");
 
+app.use((req, res, next) => {
+  console.log("Keldi:", req.method, req.url);
+  next();
+});
+
 /** 4-ROUTERS **/
 //BSSR: Backend Server Side Rendering: EJS
 //  Backend da Frontendni qurib olish
