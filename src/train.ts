@@ -33,6 +33,26 @@ function palindromCheck(soz: string): boolean {
 console.log(palindromCheck("level")); 
 console.log(palindromCheck("Engineering")); 
 
+function calculateSumOfNumbers(arr: any[]) {
+    let sum = 0;
+
+    for (let i = 0; i < arr.length; i++) {
+        if (typeof arr[i] === "number") {
+            sum = sum + arr[i];
+        }
+    }
+
+    return sum;
+}
+
+console.log(calculateSumOfNumbers([25, "7", {son: 50}, false, 40]));
+
+
+
+
+
+
+
 
 /* Project Standards:
    -Logging standards
