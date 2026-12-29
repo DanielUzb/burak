@@ -51,8 +51,17 @@ console.log(calculateSumOfNumbers([25, "7", {son: 50}, false, 40]));
 
 
 
+function objectToArray(obj: Record<string, number>): [string, number][] {
+  const result: [string, number][] = [];
 
+  for (const key in obj) {
+    result.push([key, obj[key]]);
+  }
 
+  return result;
+}
+
+console.log(objectToArray({ a: 77, b: 90 }));
 
 /* Project Standards:
    -Logging standards
