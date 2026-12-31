@@ -81,6 +81,10 @@ Traditional API
 Rest API
 GraphQL API
 ....
+*/
 
 
+
+/** Traditional FD => BSSR (adminka)=> EJS
+ Modern FD => SPA (user) => REACT
 */

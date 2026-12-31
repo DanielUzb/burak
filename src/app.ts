@@ -27,7 +27,6 @@ app.use((req, res, next) => {
 /** 4-ROUTERS **/
 //BSSR: Backend Server Side Rendering: EJS
 //  Backend da Frontendni qurib olish
-app.use('/admin', routerAdmin)
-app.use('/', router) // Single Page Application: 
-// REACT loyihamizga REST API sifatida ishlatamiz
+app.use('/admin', routerAdmin) // BSSR
+app.use('/', router) // SPA
 export default app; 

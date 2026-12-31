@@ -27,6 +27,11 @@ class Errors extends Error {
     public code: HttpCode;
     public message: Message; 
 
+    static standard = {
+        Code: HttpCode.INTERNAL_SERVER_ERROR,
+        Message: Message.SOMETHING_WENT_WRONG
+    }
+
     constructor(statusCode: HttpCode, statusMessage: Message) {
         super();
         this.code = statusCode;
