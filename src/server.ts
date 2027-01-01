@@ -17,6 +17,7 @@ mongoose
       console.log(
         `The server is running successfully on port: ${PORT}`
       );
+      console.info(`Admin project on http://localhost:${PORT}/admin \n`);
     });
   })
   .catch((err) =>
