@@ -63,6 +63,14 @@ function objectToArray(obj: Record<string, number>): [string, number][] {
 
 console.log(objectToArray({ a: 77, b: 90 }));
 
+
+function hasProperty(obj, key) {
+  return Object.hasOwn(obj, key);
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model")); 
+console.log(hasProperty({ name: "BMW", model: "M3" }, "year"));  
+
 /* Project Standards:
    -Logging standards
    -Naming standards
