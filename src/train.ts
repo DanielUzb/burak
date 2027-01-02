@@ -51,25 +51,16 @@ console.log(calculateSumOfNumbers([25, "7", {son: 50}, false, 40]));
 
 
 
-function objectToArray(obj: Record<string, number>): [string, number][] {
-  const result: [string, number][] = [];
-
-  for (const key in obj) {
-    result.push([key, obj[key]]);
-  }
-
-  return result;
+function hasProperty(obj: object, key: string): boolean {
+  return Object.prototype.hasOwnProperty.call(obj, key);
 }
 
-console.log(objectToArray({ a: 77, b: 90 }));
+const palov = { nomi: "To'y oshi", viloyat: "Andijon", guruch: "devzira" };
+
+console.log(hasProperty(palov, "viloyat")); 
+console.log(hasProperty(palov, "narxi"));   
 
 
-function hasProperty(obj, key) {
-  return Object.hasOwn(obj, key);
-}
-
-console.log(hasProperty({ name: "BMW", model: "M3" }, "model")); 
-console.log(hasProperty({ name: "BMW", model: "M3" }, "year"));  
 
 /* Project Standards:
    -Logging standards
